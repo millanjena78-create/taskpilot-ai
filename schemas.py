@@ -13,3 +13,17 @@ class TaskResponse(BaseModel):
     status: str
 
     model_config = {"from_attributes": True}
+
+
+class TaskUpdate(BaseModel):
+    title: str | None = None
+    description: str | None = None
+    status: str | None = None
+
+class ChatRequest(BaseModel):
+    message: str
+
+class ChatResponse(BaseModel):
+    response: str
+
+

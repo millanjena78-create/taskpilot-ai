@@ -3,3 +3,8 @@ uvicorn[standard]
 sqlalchemy[asyncio]
 asyncpg
 pydantic-settings
+langchain
+langchain-groq
+pytest
+pytest-asyncio
+httpx
